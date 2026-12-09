@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CR7 | ريال مدريد</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080808;color:#fff;font-family:Arial,sans-serif}
+header{padding:18px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #b99745}
+.logo{color:#d8b65b;font-size:25px;font-weight:bold}
+a{color:#d8b65b;text-decoration:none}
+.hero{min-height:430px;padding:90px 8%;display:flex;align-items:center;background:linear-gradient(90deg,#080808 10%,#080808bb),url('https://commons.wikimedia.org/wiki/Special:FilePath/Cristiano_Ronaldo_Madrid.jpg') center/cover}
+.hero h1{font-size:clamp(38px,7vw,75px);margin:10px 0;color:#e2c16b}
+.hero p{font-size:19px;line-height:1.8;max-width:600px}
+.tag{color:#d8b65b;letter-spacing:4px}
+section{padding:55px 7%}
+h2{color:#e2c16b;font-size:30px;border-right:4px solid #d8b65b;padding-right:14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:15px}
+.stat,.trophy,.story{background:#151515;border:1px solid #3d321b;padding:22px;border-radius:12px}
+.stat strong{display:block;color:#e2c16b;font-size:32px;margin-bottom:8px}
+.stat span{color:#bbb}
+.story{margin:18px 0;line-height:1.9}
+.story b{color:#e2c16b;font-size:21px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+.gallery img{width:100%;height:300px;object-fit:cover;border-radius:12px;border:1px solid #8d7135;cursor:pointer;transition:.3s}
+.gallery img:hover{transform:scale(1.025)}
+.caption{color:#c9b77f;text-align:center;padding:10px}
+.trophies{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:15px}
+.trophy{text-align:center;color:#ddd}
+.trophy strong{display:block;color:#e2c16b;font-size:24px;margin-bottom:8px}
+footer{text-align:center;padding:30px;border-top:1px solid #51421e;color:#aaa}
+#viewer{display:none;position:fixed;inset:0;background:#000e;z-index:10;align-items:center;justify-content:center;padding:20px}
+#viewer img{max-width:95%;max-height:90vh;border:2px solid #d8b65b;border-radius:10px}
+#viewer button{position:absolute;top:20px;left:25px;background:#d8b65b;border:0;padding:12px 18px;font-size:18px}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">CR7 LEGEND</div>
+<a href="../index.html">العودة للرئيسية ←</a>
+</header>
+
+<div class="hero">
+<div>
+<div class="tag">THE ROYAL ERA · 2009 — 2018</div>
+<h1>كريستيانو رونالدو</h1>
+<h2>أسطورة ريال مدريد</h2>
+<p>هنا كتب الدون واحدة من أعظم الحكايات في تاريخ كرة القدم. تسع سنوات من الأهداف والبطولات والليالي الأوروبية التي لا تُنسى.</p>
+</div>
+</div>
+
+<section>
+<h2>أرقام من التاريخ</h2>
+<div class="stats">
+<div class="stat"><strong>438</strong><span>مباراة رسمية</span></div>
+<div class="stat"><strong>450</strong><span>هدفًا مع النادي</span></div>
+<div class="stat"><strong>4</strong><span>دوري أبطال أوروبا</span></div>
+<div class="stat"><strong>9</strong><span>سنوات في مدريد</span></div>
+</div>
+</section>
+
+<section>
+<h2>رحلة الملك في مدريد</h2>
+<div class="story"><b>2009 — بداية الحكاية</b><br>انتقل رونالدو إلى ريال مدريد قادمًا من مانشستر يونايتد، وبدأ فصل جديد في مسيرته بقميص النادي الملكي.</div>
+<div class="story"><b>2011 — أولى الكؤوس الكبرى</b><br>ساهم في الفوز بكأس ملك إسبانيا، وسجل هدفًا حاسمًا في النهائي أمام برشلونة.</div>
+<div class="story"><b>2014 — العاشرة التاريخية</b><br>تُوّج ريال مدريد بدوري أبطال أوروبا للمرة العاشرة، وكان رونالدو أحد أبرز نجوم الموسم.</div>
+<div class="story"><b>2016 — بداية الهيمنة الأوروبية</b><br>فاز بدوري الأبطال مع ريال مدريد، ثم واصل الفريق كتابة التاريخ في أوروبا.</div>
+<div class="story"><b>2017 و2018 — المجد المتتالي</b><br>حقق دوري أبطال أوروبا ثلاث مرات متتالية مع الفريق، قبل أن يرحل في صيف 2018 بعد رحلة استثنائية.</div>
+</section>
+
+<section>
+<h2>معرض صور الدون</h2>
+<div class="gallery">
+<div>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cristiano_Ronaldo_in_Real_Madrid.jpg" onclick="showImage(this.src)" alt="رونالدو مع ريال مدريد">
+<div class="caption">بدايات الدون مع الملكي</div>
+</div>
+<div>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cristiano_Ronaldo_Madrid.jpg" onclick="showImage(this.src)" alt="رونالدو بقميص ريال مدريد">
+<div class="caption">رحلة المجد في مدريد</div>
+</div>
+<div>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cristiano_RonaldoEn_el_Real_Madrid.JPG" onclick="showImage(this.src)" alt="كريستيانو رونالدو">
+<div class="caption">لحظات لا تُنسى</div>
+</div>
+<div>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cristiano_Ronaldo_Real_Madrid.jpg" onclick="showImage(this.src)" alt="رونالدو في نهائي دوري الأبطال">
+<div class="caption">نهائي دوري أبطال أوروبا 2018</div>
+</div>
+</div>
+</section>
+
+<section>
+<h2>أهم البطولات مع ريال مدريد</h2>
+<div class="trophies">
+<div class="trophy"><strong>4</strong>دوري أبطال أوروبا</div>
+<div class="trophy"><strong>2</strong>الدوري الإسباني</div>
+<div class="trophy"><strong>2</strong>كأس العالم للأندية</div>
+<div class="trophy"><strong>2</strong>كأس السوبر الأوروبي</div>
+<div class="trophy"><strong>2</strong>كأس ملك إسبانيا والسوبر الإسباني؟</div>
+</div>
+</section>
+
+<footer>CR7 LEGEND — قصة أسطورة لا تتكرر 🐐</footer>
+
+<div id="viewer" onclick="this.style.display='none'">
+<button>إغلاق ✕</button>
+<img id="largeImage" src="" alt="صورة مكبرة">
+</div>
+
+<script>
+function showImage(src){
+document.getElementById('largeImage').src=src;
+document.getElementById('viewer').style.display='flex';
+}
+</script>
+</body>
+</html>

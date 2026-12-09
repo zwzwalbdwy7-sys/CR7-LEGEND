@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CR7 | طفولة الأسطورة</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080808;color:white;font-family:Arial,sans-serif}
+header{padding:20px 7%;display:flex;justify-content:space-between;border-bottom:1px solid #d5ad4d}
+.logo,h1,h2{color:#dfbd65}
+a{color:#dfbd65;text-decoration:none}
+.hero{padding:100px 8%;min-height:420px;background:linear-gradient(90deg,#080808,#080808bb),url('https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=1400') center/cover}
+.hero h1{font-size:clamp(40px,7vw,75px)}
+.hero p{font-size:19px;line-height:1.9}
+section{padding:45px 7%}
+h2{border-right:4px solid #dfbd65;padding-right:12px}
+.story{background:#171717;border:1px solid #554522;border-radius:12px;padding:22px;margin:15px 0;line-height:1.9}
+.story b{color:#dfbd65;font-size:21px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px}
+.gallery img{width:100%;height:290px;object-fit:cover;border-radius:12px;border:1px solid #9c7d3c;cursor:pointer}
+.caption{text-align:center;color:#c9b77f;padding:10px}
+.quote{text-align:center;color:#dfbd65;font-size:22px;padding:30px;line-height:1.9}
+footer{text-align:center;padding:30px;color:#aaa;border-top:1px solid #554522}
+#viewer{display:none;position:fixed;inset:0;background:#000e;align-items:center;justify-content:center;z-index:5}
+#viewer img{max-width:94%;max-height:90vh}
+#viewer button{position:absolute;top:15px;left:15px;padding:12px;background:#dfbd65;border:0}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">CR7 LEGEND</div>
+<a href="../index.html">العودة للرئيسية ←</a>
+</header>
+
+<div class="hero">
+<p>THE BEGINNING · MADEIRA, PORTUGAL</p>
+<h1>قبل أن يصبح أسطورة</h1>
+<h2>طفولة كريستيانو رونالدو</h2>
+<p>كل أسطورة لها بداية... وبداية كريستيانو كانت في جزيرة ماديرا البرتغالية، حيث بدأ طفل صغير يحلم بالوصول إلى قمة كرة القدم.</p>
+</div>
+
+<section>
+<h2>من أين بدأت الحكاية؟</h2>
+<div class="story"><b>1985 — الميلاد</b><br>وُلد كريستيانو رونالدو في 5 فبراير 1985 بمدينة فونشال في جزيرة ماديرا بالبرتغال.</div>
+<div class="story"><b>طفولة مليئة بكرة القدم</b><br>أحب كرة القدم منذ صغره، وكان يقضي ساعات طويلة في اللعب والتدريب وتطوير مهاراته.</div>
+<div class="story"><b>1995 — أول خطوة</b><br>انضم إلى نادي أندورينيا المحلي، ثم لعب لنادي ناسيونال ماديرا.</div>
+<div class="story"><b>1997 — الانتقال إلى لشبونة</b><br>انضم إلى أكاديمية سبورتينغ لشبونة وهو في الثانية عشرة من عمره، مبتعدًا عن أسرته من أجل حلمه.</div>
+<div class="story"><b>2002 — الفريق الأول</b><br>ظهر مع الفريق الأول لسبورتينغ لشبونة وبدأت موهبته تلفت الأنظار.</div>
+<div class="story"><b>2003 — بداية العالمية</b><br>انتقل إلى مانشستر يونايتد، لتبدأ رحلة كبيرة في عالم كرة القدم.</div>
+</section>
+
+<section>
+<h2>من طفل إلى أسطورة</h2>
+<div class="quote">"كل إنجاز كبير بدأ بحلم صغير... لا تتوقف عن المحاولة."</div>
+</section>
+
+<section>
+<h2>معرض صور البدايات</h2>
+<p>صور رونالدو في سنواته الأولى مع سبورتينغ لشبونة.</p>
+<div class="gallery">
+<div>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cristiano_Ronaldo_Sporting_2002.jpg" onclick="showImage(this.src)" alt="رونالدو في سبورتينغ">
+<div class="caption">بداياته مع سبورتينغ</div>
+</div>
+<div>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cristiano_Ronaldo_Sporting_Lisbon.jpg" onclick="showImage(this.src)" alt="رونالدو الشاب">
+<div class="caption">الموهبة البرتغالية الصاعدة</div>
+</div>
+<div>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cristiano_Ronaldo_2003.jpg" onclick="showImage(this.src)" alt="رونالدو عام 2003">
+<div class="caption">بداية الطريق العالمي</div>
+</div>
+</div>
+</section>
+
+<footer>CR7 LEGEND — كل أسطورة لها بداية 🐐</footer>
+
+<div id="viewer" onclick="this.style.display='none'">
+<button>إغلاق ✕</button>
+<img id="largeImage" src="" alt="صورة مكبرة">
+</div>
+<script>
+function showImage(src){
+document.getElementById('largeImage').src=src;
+document.getElementById('viewer').style.display='flex';
+}
+</script>
+</body>
+</html>
+

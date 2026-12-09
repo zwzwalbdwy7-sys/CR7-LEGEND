@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CR7 | يوفنتوس</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090909;color:white;font-family:Arial,sans-serif}
+header{padding:20px 7%;display:flex;justify-content:space-between;border-bottom:1px solid #b99a50}
+.logo,h1,h2{color:#dfbd65}
+a{color:#dfbd65;text-decoration:none}
+.hero{padding:100px 8%;min-height:390px;background:linear-gradient(90deg,#090909,#090909aa),url('https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=1400') center/cover}
+.hero h1{font-size:clamp(40px,7vw,75px)}
+.hero p{font-size:19px;line-height:1.9;max-width:650px}
+section{padding:45px 7%}
+h2{border-right:4px solid #dfbd65;padding-right:12px}
+.stats,.trophies{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:15px}
+.stat,.trophy,.story{background:#171717;border:1px solid #554522;border-radius:12px;padding:22px}
+.stat strong,.trophy strong{display:block;font-size:32px;color:#dfbd65;margin-bottom:8px}
+.story{margin:15px 0;line-height:1.9}
+.story b{color:#dfbd65;font-size:20px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px}
+.gallery img{width:100%;height:290px;object-fit:cover;border-radius:12px;border:1px solid #9c7d3c;cursor:pointer}
+.caption{text-align:center;color:#c9b77f;padding:10px}
+footer{text-align:center;padding:30px;color:#aaa;border-top:1px solid #554522}
+#viewer{display:none;position:fixed;inset:0;background:#000e;align-items:center;justify-content:center;z-index:5}
+#viewer img{max-width:94%;max-height:90vh}
+#viewer button{position:absolute;top:15px;left:15px;padding:12px;background:#dfbd65;border:0}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">CR7 LEGEND</div>
+<a href="../index.html">العودة للرئيسية ←</a>
+</header>
+
+<div class="hero">
+<div>
+<p>THE ITALIAN CHAPTER · 2018 — 2021</p>
+<h1>كريستيانو رونالدو</h1>
+<h2>أسطورة يوفنتوس</h2>
+<p>ثلاث سنوات في إيطاليا، تحدٍ جديد، أهداف حاسمة، وألقاب أضافها الدون إلى مسيرته التاريخية.</p>
+</div>
+</div>
+
+<section>
+<h2>أرقام الدون مع يوفنتوس</h2>
+<div class="stats">
+<div class="stat"><strong>134</strong>هدفًا</div>
+<div class="stat"><strong>101</strong>مباراة في الدوري الإيطالي؟ لا، هذا الرقم غير مستخدم هنا</div>
+<div class="stat"><strong>3</strong>مواسم</div>
+<div class="stat"><strong>2</strong>لقب دوري إيطالي</div>
+</div>
+</section>
+
+<section>
+<h2>رحلة رونالدو في تورينو</h2>
+<div class="story"><b>2018 — وصول الأسطورة</b><br>انتقل رونالدو من ريال مدريد إلى يوفنتوس، وبدأ تحديًا جديدًا في الدوري الإيطالي.</div>
+<div class="story"><b>2019 — أول لقب دوري</b><br>فاز بالدوري الإيطالي في موسمه الأول، وحصل على جائزة أفضل لاعب في الدوري الإيطالي.</div>
+<div class="story"><b>2020 — استمرار التألق</b><br>حقق لقب الدوري الإيطالي للمرة الثانية، وكان من أبرز نجوم الفريق.</div>
+<div class="story"><b>2021 — الوداع</b><br>أنهى رحلته مع يوفنتوس بعد الفوز بكأس إيطاليا والسوبر الإيطالي، ثم عاد إلى مانشستر يونايتد.</div>
+</section>
+
+<section>
+<h2>معرض صور الدون</h2>
+<p>الصور التالية روابط بحث مباشرة عن صور رونالدو مع يوفنتوس. لو صورة لم تظهر، هنستبدل رابطها بصورة مؤكدة.</p>
+<div class="gallery">
+<div>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cristiano_Ronaldo_Juventus_2019.jpg" onclick="showImage(this.src)" alt="رونالدو يوفنتوس">
+<div class="caption">بداية الرحلة في تورينو</div>
+</div>
+<div>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cristiano_Ronaldo_2018_Juventus.jpg" onclick="showImage(this.src)" alt="رونالدو بقميص يوفنتوس">
+<div class="caption">قميص السيدة العجوز</div>
+</div>
+<div>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cristiano_Ronaldo_2020_Juventus.jpg" onclick="showImage(this.src)" alt="رونالدو 2020">
+<div class="caption">موسم 2020</div>
+</div>
+<div>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cristiano_Ronaldo_Juventus_2021.jpg" onclick="showImage(this.src)" alt="رونالدو 2021">
+<div class="caption">الموسم الأخير</div>
+</div>
+</div>
+</section>
+
+<section>
+<h2>البطولات مع يوفنتوس</h2>
+<div class="trophies">
+<div class="trophy"><strong>2</strong>الدوري الإيطالي</div>
+<div class="trophy"><strong>1</strong>كأس إيطاليا</div>
+<div class="trophy"><strong>2</strong>السوبر الإيطالي</div>
+</div>
+</section>
+
+<footer>CR7 LEGEND — لا يتوقف عن كتابة التاريخ 🐐</footer>
+
+<div id="viewer" onclick="this.style.display='none'">
+<button>إغلاق ✕</button>
+<img id="largeImage" src="" alt="صورة مكبرة">
+</div>
+<script>
+function showImage(src){
+document.getElementById('largeImage').src=src;
+document.getElementById('viewer').style.display='flex';
+}
+</script>
+</body>
+</html>
+

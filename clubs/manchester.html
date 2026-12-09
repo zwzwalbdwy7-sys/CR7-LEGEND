@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CR7 LEGEND - Manchester United</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#080808;color:white;
+ font-family:Arial,sans-serif
+}
+header{
+ padding:20px;text-align:center;
+ color:#e8bd63;border-bottom:1px solid #a77c30
+}
+header a{color:#e8bd63;text-decoration:none}
+.hero{
+ min-height:400px;padding:30px 15px;
+ display:flex;align-items:end;
+ background:linear-gradient(transparent,#080808),
+ url('https://pbs.twimg.com/media/Efi3A_CX0AIYpc6.jpg')
+ center 25%/cover;
+}
+.hero h1{
+ font-size:clamp(35px,9vw,75px);
+ color:#e8bd63;text-shadow:2px 2px 8px black
+}
+.subtitle{color:#ddd;font-size:17px}
+section{padding:30px 15px}
+h2{
+ color:#e8bd63;text-align:center;
+ margin-bottom:25px
+}
+.gallery{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:12px
+}
+.photo{
+ background:#171717;border:1px solid #49391e;
+ border-radius:10px;overflow:hidden
+}
+.photo img{
+ width:100%;height:190px;object-fit:cover;
+ display:block;cursor:pointer;
+ transition:.3s
+}
+.photo img:active{transform:scale(.97)}
+.photo p{
+ text-align:center;padding:10px;
+ color:#e8bd63;font-size:14px
+}
+.story{
+ background:#171717;padding:20px;
+ line-height:2;border-radius:12px;color:#ddd
+}
+.stats{
+ display:grid;grid-template-columns:repeat(2,1fr);
+ gap:12px
+}
+.stat{
+ background:#191919;border:1px solid #70572e;
+ padding:18px;text-align:center;border-radius:10px
+}
+.stat strong{display:block;font-size:28px;color:#e8bd63}
+#viewer{
+ display:none;position:fixed;inset:0;
+ background:#000e;z-index:10;
+ align-items:center;justify-content:center;
+ padding:15px
+}
+#viewer img{max-width:100%;max-height:80vh;object-fit:contain}
+#close{
+ position:absolute;top:15px;left:20px;
+ color:white;font-size:35px;cursor:pointer
+}
+footer{text-align:center;padding:25px;color:#aaa}
+@media(max-width:380px){
+ .photo img{height:150px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h2>CR7 LEGEND</h2>
+<a href="../index.html">العودة للرئيسية ←</a>
+</header>
+
+<div class="hero">
+<div>
+<h1>MANCHESTER UNITED</h1>
+<p class="subtitle">رحلة الأسطورة كريستيانو رونالدو مع الشياطين الحمر</p>
+</div>
+</div>
+
+<section>
+<h2>أرقام الأسطورة</h2>
+<div class="stats">
+<div class="stat"><strong>145</strong>هدفًا</div>
+<div class="stat"><strong>346</strong>مباراة</div>
+<div class="stat"><strong>3</strong>دوريات إنجليزية</div>
+<div class="stat"><strong>1</strong>دوري أبطال أوروبا</div>
+</div>
+</section>
+
+<section>
+<h2>قصة الدون مع مانشستر</h2>
+<div class="story">
+بدأت الرحلة سنة 2003 عندما انضم رونالدو إلى
+مانشستر يونايتد قادمًا من سبورتينغ لشبونة.
+<br>
+تطور من لاعب شاب موهوب إلى نجم عالمي،
+وحقق مع الفريق الدوري الإنجليزي ودوري أبطال أوروبا.
+<br>
+في عام 2008 فاز بالكرة الذهبية لأول مرة.
+<br>
+وفي 2009 انتقل إلى ريال مدريد.
+<br>
+عاد إلى مانشستر سنة 2021، وأنهى فترته الثانية
+مع النادي في نوفمبر 2022.
+</div>
+</section>
+
+<section>
+<h2>معرض صور كريستيانو رونالدو</h2>
+<div class="gallery">
+
+<div class="photo">
+<img src="https://pbs.twimg.com/media/Efi3A_CX0AIYpc6.jpg"
+alt="رونالدو مع مانشستر 2003" onclick="show(this)">
+<p>بداية الرحلة - 2003</p>
+</div>
+
+<div class="photo">
+<img src="https://www.deportestvc.com/wp-content/uploads/2023/03/principal_cristiano-ronaldo-manchester-united-2008.jpg"
+alt="رونالدو مانشستر 2008" onclick="show(this)">
+<p>موسم المجد - 2008</p>
+</div>
+
+<div class="photo">
+<img src="https://www.soccerdigestweb.com/files/topics/24474_ext_04_0.jpg"
+alt="رونالدو ومانشستر يونايتد" onclick="show(this)">
+<p>الاحتفالات والإنجازات</p>
+</div>
+
+<div class="photo">
+<img src="https://img.allfootballapp.com/www/M00/1F/3D/720x-/-/-/CgAGVWE70SuAKwcTAAF6fDMeebU287.jpg"
+alt="تطور رونالدو في مانشستر" onclick="show(this)">
+<p>تطور الأسطورة عبر السنوات</p>
+</div>
+
+<div class="photo">
+<img src="https://pbs.twimg.com/media/CGRHF_8UYAEfVe2.jpg"
+alt="رونالدو مع كأس الاتحاد" onclick="show(this)">
+<p>أول إنجازات الكؤوس</p>
+</div>
+
+<div class="photo">
+<img src="https://bdimg6.qunliao.info/fastdfs6/M00/40/73/720x-/-/-/rBUCgGE6GdCAa_xjAAR-SKUWJ7E228.jpg"
+alt="رونالدو 2003 و2021" onclick="show(this)">
+<p>من 2003 إلى 2021</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>البطولات</h2>
+<div class="story">
+الدوري الإنجليزي الممتاز: 3 مرات<br>
+دوري أبطال أوروبا: مرة واحدة<br>
+كأس الاتحاد الإنجليزي: مرة واحدة<br>
+كأس الرابطة الإنجليزية: مرتان<br>
+كأس العالم للأندية: مرة واحدة<br>
+الدرع الخيرية: مرة واحدة
+</div>
+</section>
+
+<div id="viewer" onclick="hide()">
+<span id="close">×</span>
+<img id="large">
+</div>
+
+<footer>CR7 LEGEND © 2026 - THE LEGEND NEVER ENDS</footer>
+
+<script>
+function show(img){
+ document.getElementById('large').src=img.src;
+ document.getElementById('viewer').style.display='flex';
+}
+function hide(){
+ document.getElementById('viewer').style.display='none';
+}
+</script>
+</body>
+</html>
